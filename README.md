@@ -1,5 +1,5 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 20-11-12026
 
 ## AIM
 To create the solid model from given drawing and section the solid model
@@ -11,36 +11,36 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open **Fusion 360** and start a new design.
+2. Select the **XY plane** and create a sketch.
+3. Draw a horizontal line **70 mm** long, with its midpoint at the origin.
+4. At each end of the line, draw a circle **Ø30 mm**. Join the circles with two sloping lines to make the base outline.
+5. Add **Ø12 mm** circles at both ends, centered on the two Ø30 mm circles.
+<img width="1920" height="1080" alt="Screenshot (79)" src="https://github.com/user-attachments/assets/6dc50500-e4c9-4e9a-8b55-528f1f44063d" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+6. Finish the sketch and extrude the base outline **10 mm**.
+<img width="1920" height="1080" alt="Screenshot (80)" src="https://github.com/user-attachments/assets/7cdd4ac8-b6fa-4adf-8de9-6ff6e846e907" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+7. Select the top face of the base and create a new sketch.
+8. At the origin, draw three concentric circles: **Ø50 mm, Ø30 mm, and Ø20 mm**.
+<img width="1920" height="1080" alt="Screenshot (81)" src="https://github.com/user-attachments/assets/409e0a60-44ac-483a-a9ba-1048623689f3" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+9. Finish the sketch and extrude the ring-shaped area between the Ø50 mm and Ø30 mm circles **28 mm**, joining it to the base.
+<img width="1920" height="1080" alt="Screenshot (82)" src="https://github.com/user-attachments/assets/96bbc106-6574-47fb-b5aa-6e0133e31a09" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
-
-8.Use revolve option to convert 2D to 3D.
-
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+10. Start a sketch on the side face of the raised center section.
+11. Draw a **Ø6 mm** circle, placing its center **12 mm** below the top of the section.
+12. Finish the sketch and use **Extrude > Cut** to make the side hole through the part.
+13. Select the top face of the raised section and create a sketch.
+14. Use the **Ø20 mm** circle as the center hole, then cut it through the raised section. Add a **Ø30 mm counterbore, 6 mm deep**, from the top.
+15. Check that the two **Ø12 mm** mounting holes and the center bore are open, then save the design.
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+<img width="1920" height="1080" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/0863a812-5fea-4b50-b597-2c6d41d3d307" />
+
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/3592733d-d8e6-4720-961f-d9e7f056a8a9" />
 
 ## RESULT:
 
